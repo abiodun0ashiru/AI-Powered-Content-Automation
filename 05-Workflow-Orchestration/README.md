@@ -22,6 +22,10 @@ See the [screenshot index](../screenshots/README.md) for capture status and the 
 
 ## Verified scheduled runs
 
+![Prepare Shorts for Review run history showing the latest result and previous run](../screenshots/scheduled-run-history.png)
+
+The Scheduled dashboard shows the latest run result and the prior December 10 run. The table below records their exact times from the task history.
+
 Scheduled labels use Eastern Time. Start and completion times are taken from task history and converted to Eastern Time. The 8 a.m. record started before its scheduled label. The reason was not established.
 
 | December 10 slot | Start | Finish | Recorded state | Matching Hub output |

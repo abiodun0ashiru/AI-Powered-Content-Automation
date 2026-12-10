@@ -5,7 +5,7 @@
 | Space Jam Jordan 11s | [Space Jam video frame](space-jam-preview.png) with caption and in-frame photo credit | Captured |
 | Federal Reserve Rate Hike | [Federal Reserve video frame](fed-rate-hike-preview.png) with caption and in-frame photo credit | Captured |
 | Editorial approval workflow | [Approval Hub decision table](approval-workflow.png) | Captured |
-| Scheduled execution | Dated completed run history and the matching batch headings | Pending |
+| Scheduled execution | [Run history from the Scheduled dashboard](scheduled-run-history.png) | Captured |
 
 The [evidence register](../evidence/README.md) records the underlying verification. Keep private links, account identifiers, and unrelated drafts out of public captures.
 
