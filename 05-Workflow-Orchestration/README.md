@@ -1,0 +1,32 @@
+# Workflow orchestration
+
+## Objective
+
+Prepare recurring editorial batches and verify that runs save their output.
+
+## Implementation
+
+The active Prepare Shorts for Review task is configured for 4 a.m., 8 a.m., noon, 3 p.m., and 6 p.m. in America/New_York. It saves drafts and holds in the Approval Hub, skips a slot if its batch already exists, and preserves previous review decisions.
+
+## Technical skills
+
+Scheduling, duplicate prevention, and cross-checking run records against persisted output.
+
+## Validation results
+
+Two completed run records on December 10, 2026 match dated Hub batches. See the run table below.
+
+## Supporting screenshots
+
+See the [screenshot index](../screenshots/README.md) for capture status and the [technical reference](../docs/workflow.md) for details.
+
+## Verified scheduled runs
+
+Scheduled labels use Eastern Time. Start and completion times are taken from task history and converted to Eastern Time. The 8 a.m. record started before its scheduled label. The reason was not established.
+
+| December 10 slot | Start | Finish | Recorded state | Matching Hub output |
+| --- | --- | --- | --- | --- |
+| 8:00 a.m. | 7:56:16 a.m. | 7:58:29 a.m. | Completed | Two v1 cards covering Mase and the National Film Registry |
+| Noon | 12:02:14 p.m. | 12:05:01 p.m. | Completed | One v1 card with a 39-second draft, marked Needs review |
+
+The Hub also shows a separate 7:30 a.m. manual batch containing the two proof-of-concept cards. The scheduled run records verify the editorial preparation stage.

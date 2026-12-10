@@ -12,3 +12,5 @@ Project screenshots are pending. Use these filenames when sanitized captures are
 | `06-publication-confirmation.png` | Upload receipt or channel listing, when verified |
 
 Return to the [evidence register](../README.md).
+
+The [root screenshot index](../../screenshots/README.md) is the current location for prototype, approval, and scheduling evidence.

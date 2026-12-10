@@ -4,7 +4,7 @@ The project record describes the following operating stages. The handoff records
 
 | Stage | Reported process | Evidence to capture |
 | --- | --- | --- |
-| Schedule | ChatGPT Automations prepares recurring editorial batches. Earlier project notes describe five daily Eastern Time windows. Exact times, activation state, and execution history require a settings capture. | Schedule, time zone, and one timestamped run |
+| Schedule | ChatGPT Automations prepares recurring editorial batches. The active task runs at 4 a.m., 8 a.m., noon, 3 p.m., and 6 p.m. Eastern Time. Two completed runs matched saved batches on December 10, 2026. | Schedule, time zone, and one timestamped run |
 | Research | ChatGPT supports topic discovery and prepares research for current events, entertainment, and trending subjects. | Selected topic, dated sources, key claims, and unresolved facts |
 | Script | ChatGPT converts research into narration-ready copy. | Source references, script version, and editor corrections |
 | Narration | ElevenLabs generates audio using a personalized voice. | Redacted generation record, script revision, and audio duration |
@@ -20,4 +20,4 @@ The project record describes the following operating stages. The handoff records
 - [ ] Record the decision against the exact media revision. Send any material revision back through review.
 - [ ] Record publication evidence separately from approval.
 
-See [evidence capture](../evidence/README.md) and [validation cases](testing.md).
+See [verified execution records](../05-Workflow-Orchestration/README.md), [evidence capture](../evidence/README.md) and [validation cases](testing.md).
