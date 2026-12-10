@@ -1,0 +1,23 @@
+# Editorial workflow
+
+The project record describes the following operating stages. The handoff records below define what to capture when documenting a fresh run.
+
+| Stage | Reported process | Evidence to capture |
+| --- | --- | --- |
+| Schedule | ChatGPT Automations prepares recurring editorial batches. Earlier project notes describe five daily Eastern Time windows. Exact times, activation state, and execution history require a settings capture. | Schedule, time zone, and one timestamped run |
+| Research | ChatGPT supports topic discovery and prepares research for current events, entertainment, and trending subjects. | Selected topic, dated sources, key claims, and unresolved facts |
+| Script | ChatGPT converts research into narration-ready copy. | Source references, script version, and editor corrections |
+| Narration | ElevenLabs generates audio using a personalized voice. | Redacted generation record, script revision, and audio duration |
+| Multimedia | Assemble relevant visuals, narration, captions, and scene transitions into a short. The rendering tool and assembly method are unspecified in the source record. | Timeline or preview showing caption alignment and visual changes |
+| Review | Prepare the finished video for editorial review in ChatGPT Pages. Editorial approval precedes publication in the described process. | Asset revision, reviewer decision, date, and any requested changes |
+| Release | YouTube is identified as the distribution channel. A sample upload, publish method, and API execution remain unverified. | Approved asset revision, resulting public URL or redacted upload receipt, and visibility |
+
+## Editorial checklist
+
+- [ ] Confirm the central claims and check dates, spellings, and context against sources.
+- [ ] Listen for incorrect pronunciations and compare captions with the narration.
+- [ ] Review the relevance and usage rights of each visual and audio asset.
+- [ ] Record the decision against the exact media revision. Send any material revision back through review.
+- [ ] Record publication evidence separately from approval.
+
+See [evidence capture](../evidence/README.md) and [validation cases](testing.md).
