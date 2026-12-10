@@ -11,7 +11,7 @@ WHATSPOPPINGNOW is a short-form digital media project with a current editorial f
 3. Generate narration with a personalized ElevenLabs voice and assemble it with timed captions and topic-matched visuals.
 4. Prepare the finished short for editorial review in ChatGPT Pages. The editor controls the publication decision.
 
-**Proof of concept:** Space Jam (34 seconds) and Federal Reserve Rate Hike (31 seconds) reached final review preparation. Both are described as using AI narration, synchronized captions, and relevant visuals. The previews originated in a separate manual batch. Both YouTube links were verified, and Studio shows the Fed Short as Public and Published. See [Publishing](07-Publishing/README.md) for the evidence. Efficiency measurements remain pending. [Evidence and capture checklist](evidence/README.md)
+**Proof of concept:** Space Jam (34 seconds) and Federal Reserve Rate Hike (31 seconds) reached final review preparation. Both are described as using AI narration, synchronized captions, and relevant visuals. The previews originated in a separate manual batch. Studio shows the Fed Short as Public and Published. The channel owner later deleted the Space Jam Short. See [Publishing](07-Publishing/README.md) for the evidence. Efficiency measurements remain pending. [Evidence and capture checklist](evidence/README.md)
 
 | Component | Project status |
 | --- | --- |
@@ -19,7 +19,7 @@ WHATSPOPPINGNOW is a short-form digital media project with a current editorial f
 | ChatGPT Automations | Active schedule and two completed editorial runs verified |
 | ElevenLabs narration and short-form assembly | Reported used in both proof-of-concept cases |
 | ChatGPT Pages | Review queue and both prototype statuses verified |
-| YouTube | Both proof-of-concept links verified |
+| YouTube | Fed Short verified in Studio. Space Jam Short deleted. |
 | Creatomate and n8n | Planned rendering integration and proposed orchestration |
 | YouTube Data API | Automated publishing pending verification |
 
