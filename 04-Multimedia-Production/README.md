@@ -14,8 +14,10 @@ Visual sequencing, caption timing, and media review.
 
 ## Validation results
 
-The Hub links the Space Jam and Federal Reserve previews. Frame captures and playback checks are pending.
+The Hub links the Space Jam and Federal Reserve previews. Both previews rendered in the Library player.
 
 ## Supporting screenshots
 
 See the [screenshot index](../screenshots/README.md) for capture status and the [technical reference](../09-Testing-and-Validation/README.md) for details.
+
+[Space Jam frame](../screenshots/space-jam-preview.png) · [Federal Reserve frame](../screenshots/fed-rate-hike-preview.png)

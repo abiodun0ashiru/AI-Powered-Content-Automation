@@ -14,8 +14,10 @@ Version-specific sign-off and release governance.
 
 ## Validation results
 
-Both prototype cards show Ready for final review. A completed publish decision and screenshot are pending.
+Both prototype cards show Ready for final review. The decision table was captured from the live Hub. This capture documents the review procedure.
 
 ## Supporting screenshots
 
 See the [screenshot index](../screenshots/README.md) for capture status and the [technical reference](../evidence/README.md) for details.
+
+![Approval Hub decision table](../screenshots/approval-workflow.png)
