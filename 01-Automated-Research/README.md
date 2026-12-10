@@ -8,6 +8,8 @@ Find timely stories and substantiate material claims.
 
 The task searches a 24-hour window for technology, AI, cybersecurity, crypto, quantum computing, science, and politics. It checks primary records and independent reporting, deduplicates by event and date, and records gaps and holds. Political coverage distinguishes proposals and partisan claims from confirmed outcomes. Science and quantum coverage identifies preprints and distinguishes laboratory results from demonstrated use. Cybersecurity coverage explains impact and protective actions.
 
+The channel previously covered general news and entertainment. During that phase the task started with general news and entertainment outlets. The tech-focused workflow starts with sources such as official release notes, vendor advisories, regulator filings, and original research, then checks independent coverage. The earlier batches remain part of the project record.
+
 ## Technical skills
 
 Source validation, editorial triage, and deduplication.

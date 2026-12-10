@@ -12,6 +12,10 @@ The project record describes the following operating stages. The handoff records
 | Review | Prepare the finished video for editorial review in ChatGPT Pages. Editorial approval precedes publication in the described process. | Asset revision, reviewer decision, date, and any requested changes |
 | Release | YouTube is identified as the distribution channel. A sample upload, publish method, and API execution remain unverified. | Approved asset revision, resulting public URL or redacted upload receipt, and visibility |
 
+## Editorial scope change
+
+Earlier batches covered general news and entertainment. The current task emphasizes tech and looks for a concrete takeaway for viewers. Politics stays in scope, including developments in AI policy, digital privacy, and regulation. The same versioned review and approval process applies to the new topics.
+
 ## Editorial checklist
 
 - [ ] Confirm the central claims and check dates, spellings, and context against sources.
