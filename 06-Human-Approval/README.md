@@ -14,7 +14,7 @@ Version-specific sign-off and release governance.
 
 ## Validation results
 
-Both prototype cards show Ready for final review. The decision table was captured from the live Hub. This capture documents the review procedure.
+The prototype cards recorded the previews at Ready for final review. See [Publishing](../07-Publishing/README.md) for the later release evidence. The decision table was captured from the live Hub. This capture documents the review procedure.
 
 ## Supporting screenshots
 
