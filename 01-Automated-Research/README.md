@@ -6,7 +6,7 @@ Find timely stories and substantiate material claims.
 
 ## Implementation
 
-The task searches a 24-hour window, starts with Fox News and HotNewHipHop, looks for primary and independent sources, deduplicates by event and date, and records gaps and holds.
+The task searches a 24-hour window for technology, AI, cybersecurity, crypto, quantum computing, science, and politics. It checks primary records and independent reporting, deduplicates by event and date, and records gaps and holds. Political coverage distinguishes proposals and partisan claims from confirmed outcomes. Science and quantum coverage identifies preprints and distinguishes laboratory results from demonstrated use. Cybersecurity coverage explains impact and protective actions.
 
 ## Technical skills
 

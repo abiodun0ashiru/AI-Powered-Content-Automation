@@ -1,6 +1,6 @@
 # WHATSPOPPINGNOW | AI-Powered Content Automation
 
-WHATSPOPPINGNOW is a short-form digital media project covering current events, entertainment, and trending topics. Its content workflow uses AI to prepare research, scripts, and narration, with an editorial review step before publication. The goal is to reduce repetitive production work while keeping accuracy and release decisions with the editor.
+WHATSPOPPINGNOW is a short-form digital media project with a current editorial focus on technology, AI, cybersecurity, crypto, quantum computing, science, and politics. Its content workflow uses AI to prepare research, scripts, and narration, with an editorial review step before publication. The goal is to reduce repetitive production work while keeping accuracy and release decisions with the editor.
 
 **Status:** Active development. The project began in December 2026. This repository contains the portfolio documentation. Two scheduled editorial runs were verified against the Approval Hub. The original project record supplies additional implementation context.
 
