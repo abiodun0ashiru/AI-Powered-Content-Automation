@@ -1,12 +1,12 @@
 # WHATSPOPPINGNOW | AI-Powered Content Automation
 
-WHATSPOPPINGNOW is a short-form digital media project with a current editorial focus on technology, AI, cybersecurity, crypto, quantum computing, science, and politics. Its content workflow uses AI to prepare research, scripts, and narration, with an editorial review step before publication. The goal is to reduce repetitive production work while keeping accuracy and release decisions with the editor.
+WHATSPOPPINGNOW is a short-form digital media project with a current editorial focus on technology, AI, cybersecurity, crypto, quantum computing, science, politics, U.S. national news, and international affairs. Its content workflow uses AI to prepare research, scripts, and narration, with an editorial review step before publication. The goal is to reduce repetitive production work while keeping accuracy and release decisions with the editor.
 
 **Status:** Active development. The project began in December 2026. This repository contains the portfolio documentation. Two scheduled editorial runs were verified against the Approval Hub. The original project record supplies additional implementation context.
 
 ## Editorial shift from general news to tech
 
-WHATSPOPPINGNOW started with general news, current events, and entertainment. The Space Jam and Federal Reserve prototypes document that earlier phase. The channel now focuses on technology news, including AI, cybersecurity, crypto, quantum computing, and science. Politics remains in scope alongside that focus, including AI policy, digital privacy, and regulation.
+WHATSPOPPINGNOW started with general news, current events, and entertainment. The Space Jam and Federal Reserve prototypes document that earlier phase. The channel now focuses on technology news, including AI, cybersecurity, crypto, quantum computing, and science. The current workflow also explicitly covers politics, U.S. national news, and international affairs. It uses official records and independent reporting to verify material claims.
 
 The research workflow now prioritizes stories with a concrete viewer takeaway, such as a software change, a security update, or a research result whose practical significance can be explained. Earlier batches and previews document how the workflow developed.
 

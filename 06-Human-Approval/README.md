@@ -16,6 +16,8 @@ Version-specific sign-off and release governance.
 
 The prototype cards recorded the previews at Ready for final review. See [Publishing](../07-Publishing/README.md) for the later release evidence. The decision table was captured from the live Hub. This capture documents the review procedure.
 
+On December 10, 2026, the Approval Hub showed three scheduled story cards from the 8 a.m. and noon batches at **Approved to render**. This records an editorial decision. Finished renders for those cards were not verified.
+
 ## Supporting screenshots
 
 See the [screenshot index](../screenshots/README.md) for capture status and the [technical reference](../evidence/README.md) for details.
