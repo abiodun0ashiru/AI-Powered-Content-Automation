@@ -8,6 +8,8 @@ Prepare recurring editorial batches and verify that runs save their output.
 
 The active Prepare Shorts for Review task is configured for 4 a.m., 8 a.m., noon, 3 p.m., and 6 p.m. in America/New_York. It saves drafts and holds in the Approval Hub, skips a slot if its batch already exists, and preserves previous review decisions.
 
+The current schedule can mark eligible drafts **Approved to render** after editorial checks and route material issues to **Hold**. Its configuration allows further production through authorized, verified integrations. The December 11 and 12 Hub records document that unattended access to the authorized narration voice remained unavailable for some runs. Their saved scripts are evidence of editorial preparation.
+
 ## Technical skills
 
 Scheduling, duplicate prevention, and cross-checking run records against persisted output.

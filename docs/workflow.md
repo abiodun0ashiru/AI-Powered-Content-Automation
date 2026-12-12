@@ -16,6 +16,10 @@ The project record describes the following operating stages. The handoff records
 
 Earlier batches covered general news and entertainment. The current task emphasizes tech and looks for a concrete takeaway for viewers. The task also covers politics, U.S. national news, and international affairs, including federal policy, court rulings, diplomacy, elections abroad, and sanctions. The same versioned review and approval process applies to the new topics.
 
+## Current production handoff
+
+The scheduled task now also covers pop culture, sports, celebrity and hip-hop news, business, and significant viral current events. It can approve eligible stories for rendering after editorial checks and hold stories with unresolved facts, rights, or other material issues. Current settings target 25–45 second Shorts where appropriate and request a long-form outline when the available evidence supports one. The Keyonte George release demonstrates the reported owner-approved vidIQ handoff. The task can stop at script approval if unattended narration or another required capability is unavailable.
+
 ## Editorial checklist
 
 - [ ] Confirm the central claims and check dates, spellings, and context against sources.

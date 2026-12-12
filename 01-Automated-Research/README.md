@@ -10,6 +10,8 @@ The task searches a 24-hour window for technology, AI, cybersecurity, crypto, qu
 
 The channel previously covered general news and entertainment. During that phase the task started with general news and entertainment outlets. The tech-focused workflow starts with sources such as official release notes, vendor advisories, regulator filings, and original research, then checks independent coverage. The earlier batches remain part of the project record.
 
+The task now also covers pop culture, sports, celebrity and hip-hop news, business, and significant viral current events. It looks for official league, team, artist, or studio announcements and independent coverage. Candidate scores guide prioritization. An unresolved material issue still requires a hold.
+
 ## Technical skills
 
 Source validation, editorial triage, and deduplication.
