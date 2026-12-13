@@ -6,7 +6,7 @@ Record channel releases against their approved assets.
 
 ## Implementation
 
-The Hub describes publishing or scheduling through YouTube Studio after owner approval, followed by recording the URL and publication time. API publishing remains pending verification.
+The Hub describes publishing or scheduling through YouTube Studio after owner approval, followed by recording the URL and publication time. The Hub also records owner-approved delivery through vidIQ. Direct YouTube Data API publishing remains pending verification.
 
 ## Technical skills
 
@@ -24,6 +24,12 @@ The Fed Short is the original proof-of-concept release documented here. The chan
 ### Verified publishing handoff
 
 The Approval Hub records a December 11, 2026 release for [Keyonte George Stuns the Lakers With 0.2 Seconds Left](https://www.youtube.com/watch?v=ckH1wy7YT3A). The Hub records an Olo-narrated export, owner approval of the exact draft, and a vidIQ publication confirmation. Independent public playback could not be confirmed during this check. The record establishes a completed approval and delivery handoff. Unattended rendering remains dependent on access to the authorized voice integration.
+
+### Publishing fallback and duplicate checks
+
+The Approval Hub records two versions of the federal funding story released on December 12, 2026. It logs the [Senate-passage update](https://www.youtube.com/watch?v=Uf4bzDTJ0ZY) as delivered through vidIQ after owner approval. It logs the [signed-bill update](https://www.youtube.com/shorts/mz4sqQdrCD0) as published through YouTube Studio after exact-draft approval and vidIQ reached its daily limit. Independent public playback was unavailable during this check.
+
+The Hub tracks the Studio upload separately from the unpublished vidIQ draft. Check the existing YouTube upload before retrying a draft for the same version. A separate Studio upload was still processing in the Hub record. Confirm public visibility before marking a processing upload as published.
 
 ## Supporting screenshots
 

@@ -12,6 +12,8 @@ The channel previously covered general news and entertainment. During that phase
 
 The task now also covers pop culture, sports, celebrity and hip-hop news, business, and significant viral current events. It looks for official league, team, artist, or studio announcements and independent coverage. Candidate scores guide prioritization. An unresolved material issue still requires a hold.
 
+The scheduled task now explicitly checks public social posts for discovery, including Reddit and X and other platforms where relevant and accessible. It records direct links, timestamps, and visible engagement when available. It verifies material claims with primary records and independent reporting and records access gaps.
+
 ## Technical skills
 
 Source validation, editorial triage, and deduplication.
