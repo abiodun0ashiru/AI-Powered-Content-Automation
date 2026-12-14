@@ -31,6 +31,10 @@ The Approval Hub records two versions of the federal funding story released on D
 
 The Hub tracks the Studio upload separately from the unpublished vidIQ draft. Check the existing YouTube upload before retrying a draft for the same version. A separate Studio upload was still processing in the Hub record. Confirm public visibility before marking a processing upload as published.
 
+### Corrected export and release
+
+On December 13, the Approval Hub records owner approval of the exact draft for the corrected Ledger explainer. vidIQ reached its daily limit before submission. The Hub logs a [YouTube Studio release](https://youtube.com/shorts/XJAHI2Ckw9M) and records the unused vidIQ draft as superseded. The earlier v1 export was also superseded. This is the Hub’s release record. Independent public playback was unavailable during this check.
+
 ## Supporting screenshots
 
 ![YouTube Studio showing the Fed Short as Public and Published](../screenshots/youtube-studio-publishing.png)
