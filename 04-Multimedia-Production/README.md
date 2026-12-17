@@ -24,6 +24,10 @@ On December 13, the Approval Hub recorded a corrected Ledger explainer as v2, wi
 
 The December 14 Approval Hub records two vertical review exports, 27.9 and 35.2 seconds, with timed captions, original graphics, and a spoken subscription prompt after the payoff. The scheduled evening run reached script approval. The Hub separately records narration for a review copy generated in an existing ElevenLabs session. See the [subscriber conversion test](../10-Performance-Analytics/README.md#subscriber-conversion-test).
 
+### Long-form production
+
+The Approval Hub records a 4-minute, 15-second horizontal 1080p review export for the U.S.–India tariff explainer, with authorized narration and original graphics. The owner approved the exact release draft. This is a documented long-form production example alongside the vertical Shorts.
+
 ## Supporting screenshots
 
 See the [screenshot index](../screenshots/README.md) for capture status and the [technical reference](../09-Testing-and-Validation/README.md) for details.

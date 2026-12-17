@@ -35,6 +35,10 @@ The Hub tracks the Studio upload separately from the unpublished vidIQ draft. Ch
 
 On December 13, the Approval Hub records owner approval of the exact draft for the corrected Ledger explainer. vidIQ reached its daily limit before submission. The Hub logs a [YouTube Studio release](https://youtube.com/shorts/XJAHI2Ckw9M) and records the unused vidIQ draft as superseded. The earlier v1 export was also superseded. This is the Hub’s release record. Independent public playback was unavailable during this check.
 
+### Long-form release
+
+The Approval Hub records owner approval of the exact draft for [When Could U.S.–India Tariffs Actually Change?](https://www.youtube.com/watch?v=7qNhScoFkdA) and vidIQ confirmation of public release on December 15, 2026, Eastern Time. Independent playback was unavailable during this check.
+
 ## Supporting screenshots
 
 ![YouTube Studio showing the Fed Short as Public and Published](../screenshots/youtube-studio-publishing.png)
