@@ -6,7 +6,7 @@ Prepare recurring editorial batches and verify that runs save their output.
 
 ## Implementation
 
-The active Prepare Shorts for Review task is configured for 4 a.m., 8 a.m., noon, 3 p.m., and 6 p.m. in America/New_York. It saves drafts and holds in the Approval Hub, skips a slot if its batch already exists, and preserves previous review decisions.
+The active Prepare Shorts for Review task is configured for 5:30 a.m. daily in America/New_York starting December 18, 2026. It previously ran at 4 a.m., 8 a.m., noon, 3 p.m., and 6 p.m. Eastern. The first run under the new schedule was pending when the setting was verified. It saves drafts and holds in the Approval Hub, skips a slot if its batch already exists, and preserves previous review decisions.
 
 The current schedule can mark eligible drafts **Approved to render** after editorial checks and route material issues to **Hold**. Its configuration allows further production through authorized, verified integrations. The December 11 and 12 Hub records document that unattended access to the authorized narration voice remained unavailable for some runs. Their saved scripts are evidence of editorial preparation.
 
@@ -26,7 +26,7 @@ See the [screenshot index](../screenshots/README.md) for capture status and the 
 
 ![Prepare Shorts for Review run history showing the latest result and previous run](../screenshots/scheduled-run-history.png)
 
-The Scheduled dashboard shows the latest run result and the prior December 10 run. The table below records their exact times from the task history.
+This historical Scheduled dashboard capture shows two December 10 runs under the previous schedule. The table below records their exact times from the task history.
 
 Scheduled labels use Eastern Time. Start and completion times are taken from task history and converted to Eastern Time. The 8 a.m. record started before its scheduled label. The reason was not established.
 

@@ -4,7 +4,7 @@ The project record describes the following operating stages. The handoff records
 
 | Stage | Reported process | Evidence to capture |
 | --- | --- | --- |
-| Schedule | ChatGPT Automations prepares recurring editorial batches. The active task runs at 4 a.m., 8 a.m., noon, 3 p.m., and 6 p.m. Eastern Time. Two completed runs matched saved batches on December 10, 2026. | Schedule, time zone, and one timestamped run |
+| Schedule | ChatGPT Automations prepares recurring editorial batches. The active task is scheduled for 5:30 a.m. Eastern daily starting December 18, 2026. See [Workflow Orchestration](../05-Workflow-Orchestration/README.md) for the previous schedule. Two completed runs matched saved batches on December 10, 2026. | Schedule, time zone, and one timestamped run |
 | Research | ChatGPT prepares research on technology, AI, cybersecurity, crypto, quantum computing, science, politics, U.S. national news, and international affairs, with primary records and independent corroboration where available. | Selected topic, dated sources, key claims, and unresolved facts |
 | Script | ChatGPT converts research into narration-ready copy. | Source references, script version, and editor corrections |
 | Narration | ElevenLabs generates audio using a personalized voice. | Redacted generation record, script revision, and audio duration |
