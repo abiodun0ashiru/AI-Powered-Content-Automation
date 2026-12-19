@@ -6,7 +6,7 @@ Prepare recurring editorial batches and verify that runs save their output.
 
 ## Implementation
 
-The active Prepare Shorts for Review task is configured for 5:30 a.m. daily in America/New_York starting December 18, 2026. It previously ran at 4 a.m., 8 a.m., noon, 3 p.m., and 6 p.m. Eastern. The first run under the new schedule was pending when the setting was verified. It saves drafts and holds in the Approval Hub, skips a slot if its batch already exists, and preserves previous review decisions.
+The active Prepare Shorts for Review task is configured for 5:30 a.m. daily in America/New_York starting December 18, 2026. It previously ran at 4 a.m., 8 a.m., noon, 3 p.m., and 6 p.m. Eastern. The first run under the new schedule completed on December 18. It saves drafts and holds in the Approval Hub, skips a slot if its batch already exists, and preserves previous review decisions.
 
 The current schedule can mark eligible drafts **Approved to render** after editorial checks and route material issues to **Hold**. Its configuration allows further production through authorized, verified integrations. The December 11 and 12 Hub records document that unattended access to the authorized narration voice remained unavailable for some runs. Their saved scripts are evidence of editorial preparation.
 
@@ -21,6 +21,10 @@ Two completed run records on December 10, 2026 match dated Hub batches. See the 
 ## Supporting screenshots
 
 See the [screenshot index](../screenshots/README.md) for capture status and the [technical reference](../docs/workflow.md) for details.
+
+## First run on the daily schedule
+
+The December 18, 2026 run was scheduled for 5:30 a.m. Eastern. Task history records a 5:28:25 a.m. start and a 5:39:35 a.m. completion. The matching Approval Hub batch contained three scripts marked **Approved to render** and one long-form outline. Production stopped at script approval because the authorized narration voice was unavailable to the unattended run.
 
 ## Verified scheduled runs
 
