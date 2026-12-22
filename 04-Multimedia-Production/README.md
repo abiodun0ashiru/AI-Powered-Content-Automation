@@ -28,6 +28,10 @@ The December 14 Approval Hub records two vertical review exports, 27.9 and 35.2 
 
 The Approval Hub records a 4-minute, 15-second horizontal 1080p review export for the U.S.–India tariff explainer, with authorized narration and original graphics. The owner approved the exact release draft. This is a documented long-form production example alongside the vertical Shorts.
 
+### Interactive ElevenLabs and FFmpeg handoff
+
+The December 21 task result records three scripts approved to render. That run lacked unattended access to the authorized Olo voice. The Approval Hub separately records three owner-requested review exports produced using the signed-in ElevenLabs session and the existing FFmpeg workflow. The three MP4s are 1080 × 1920 at 30 fps with H.264 video and AAC audio. The Hub records all three as awaiting final review at the time of this check.
+
 ## Supporting screenshots
 
 See the [screenshot index](../screenshots/README.md) for capture status and the [technical reference](../09-Testing-and-Validation/README.md) for details.
