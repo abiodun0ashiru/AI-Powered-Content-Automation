@@ -39,6 +39,10 @@ On December 13, the Approval Hub records owner approval of the exact draft for t
 
 The Approval Hub records owner approval of the exact draft for [When Could U.S.–India Tariffs Actually Change?](https://www.youtube.com/watch?v=7qNhScoFkdA) and vidIQ confirmation of public release on December 15, 2026, Eastern Time. Independent playback was unavailable during this check.
 
+### Mixed-format batch release
+
+The Approval Hub records owner approval of four exact saved drafts from December 23, covering Shorts and a long-form video. It records three verified vidIQ deliveries before the daily limit and a confirmed YouTube Studio release for the fourth. The fourth vidIQ draft was never submitted. The Hub retained its record so a retry would not create another upload.
+
 ## Supporting screenshots
 
 ![YouTube Studio showing the Fed Short as Public and Published](../screenshots/youtube-studio-publishing.png)
