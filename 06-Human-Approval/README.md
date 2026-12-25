@@ -20,6 +20,10 @@ On December 10, 2026, the Approval Hub showed three scheduled story cards from t
 
 The December 11 Keyonte George card records separate owner approvals for rendering and for the exact vidIQ release draft. The December 12 batch includes a card marked Approved to render by the workflow.
 
+### Post-publication factual review
+
+The December 24 Approval Hub batch flagged an already published iOS security Short for factual re-review when an independent government source became accessible. The flag preserved the original release and owner approval. The Hub calls for a new version only when a reviewed change materially affects what viewers need to know.
+
 ## Supporting screenshots
 
 See the [screenshot index](../screenshots/README.md) for capture status and the [technical reference](../evidence/README.md) for details.
