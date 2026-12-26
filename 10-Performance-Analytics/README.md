@@ -14,7 +14,9 @@ Baseline design and operational measurement.
 
 ## Validation results
 
-Two recorded scheduler completions establish execution evidence. Comparable labor timings and audience metrics remain pending.
+Comparable labor timings remain pending. The December 25 Approval Hub records the use of vidIQ’s channel listing and whole-day report. The listing returned cumulative views and likes. The report returned views, watch minutes, average percentage viewed, and subscriber gains for selected videos over its reporting window.
+
+These observations were collected at different publication ages. The report can lag the channel listing, and missing rows are treated as unavailable. The December 25 check did not return matched seven-day engaged views and subscriber gains, so the conversion result is unavailable.
 
 ### Subscriber conversion test
 
